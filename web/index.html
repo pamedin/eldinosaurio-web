@@ -19,7 +19,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Londrina+Solid:wght@300;400;900&display=swap">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body class="dormido">
 <canvas id="lienzo" aria-hidden="true"></canvas>
@@ -54,13 +54,12 @@
       <span id="c-tiempo">0:00</span>
     </div>
     <div id="c-extra">
-      <button id="c-letra" class="boton" aria-expanded="false" aria-controls="letra">Letra</button>
-      <button id="c-otra" class="boton"></button>
+      <button id="c-letra" class="boton" aria-expanded="true" aria-controls="letra">Ocultar letra</button>
       <a id="c-video" class="boton" target="_blank" rel="noopener">Ver el videoclip</a>
       <a id="c-disco" class="boton" target="_blank" rel="noopener" href="https://orcd.co/invierlargo">Escuchar en plataformas</a>
     </div>
   </div>
-  <div id="letra" hidden tabindex="0" aria-label="Letra"></div>
+  <div id="letra" tabindex="0" role="group" aria-label="Letra. Pulsa un verso para ir a ese momento"></div>
 </section>
 
 <section id="gira" hidden aria-labelledby="g-titulo">
@@ -137,16 +136,16 @@
   <ul id="l-ul"></ul>
   <button id="l-cerrar" class="boton">Cerrar</button>
 </dialog>
-<dialog id="video" aria-label="Videoclip">
+<dialog id="video" aria-labelledby="v-titulo">
+  <div id="v-barra"><h2 id="v-titulo"></h2><button id="v-cerrar" class="boton rojo">Cerrar vídeo</button></div>
   <div id="v-marco"></div>
-  <button id="v-cerrar" class="boton">Cerrar</button>
 </dialog>
 <div id="aviso" role="status"></div>
 <audio id="audio" preload="none"></audio>
 
-<script src="canciones.js"></script>
-<script src="letras.js"></script>
-<script src="pintura.js"></script>
-<script src="habitacion.js?v=2"></script>
+<script src="canciones.js?v=4"></script>
+<script src="letras.js?v=4"></script>
+<script src="pintura.js?v=4"></script>
+<script src="habitacion.js?v=4"></script>
 </body>
 </html>

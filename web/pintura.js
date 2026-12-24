@@ -68,6 +68,8 @@ void main(){
     vec2 o=vec2(h(id),h(id+9.))-.5;float k=smoothstep(.75,.0,dm)*.5+B*.55+.08;u+=o*k*.2+o*sin(T*.4+h(id)*6.)*.012;c=t(u);float e=smoothstep(.0,.06,m2-m);c=c*mix(.25,1.,e)*(1.+o.x*.7)+(1.-e)*vec3(.35,.6,.65)*A*.6;}
   else if(modo==10){float ojo=length((u-vec2(.47,.37))*vec2(1.,1.));u+=(fbm(vec2(u.x*20.,u.y*7.-T*.4))-.5)*.014*smoothstep(.15,.4,ojo);if(ojo<.09)u-=vec2(torch.x,-torch.y)*.012*smoothstep(.09,.04,ojo);c=t(u);c*=.82+smoothstep(.12,.03,ojo)*(.5+B*.9);c*=.65+.6*smoothstep(.8,.1,dm);}
   else if(modo==11){float d1=sin(T*.21)*.025,d2=cos(T*.17)*.03;c=max(t(u+vec2(d1,0.)),t(vec2(1.-u.x,u.y)*1.+vec2(d2,.02))*(.35+.4*B));float f=fbm(vec2(u.x*3.+T*.12,u.y*4.-T*.05));c=mix(c,vec3(.62,.72,.78),f*f*.75*(.55+B*.6));c*=.55+.75*smoothstep(.75,.0,dm);}
+  else if(modo==13){u+=(vec2(fbm(u*5.+T*.08),fbm(u*5.+9.-T*.07))-.5)*.02;c=t(u);float r=length((p-vec2(.5+.22*sin(T*.13),-.12))*vec2(asp*.8,1.));float haz=exp(-r*(2.6-B*1.5));float mano=smoothstep(.5,.0,dm);
+    c=c*(.06+haz*(1.1+B*1.5)+mano*.85)+vec3(1.,.86,.55)*haz*(.10+B*.28)*(.75+.5*fbm(vec2(u.x*9.+T*.2,u.y*2.-T*.15)));}
   else {vec2 z=u-vec2(.40,.42);c=vec3(0.);for(int i=0;i<9;i++)c+=t(vec2(.40,.42)+z*(1.-float(i)*(.006+B*.011)*smoothstep(.12,.55,length(z-vec2(.27,.16)))));c/=9.;c*=1.+A*.12;}
   c*=1.-.45*pow(length(q)*.72,3.);c+=(h(q*517.+fract(T)*3.)-.5)*.02;
   gl_FragColor=vec4(c*abre,1.);

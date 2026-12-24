@@ -3,7 +3,7 @@
 Sitio estático, sin compilación. Todo lo que se publica está en `web/`.
 
 - `web/canciones.js`: canciones, dónde se esconde cada una y fechas de la gira
-- `web/letras.js`: letras
+- `web/letras.js`: letras, con el segundo en que empieza cada verso
 - `web/habitacion.js`: navegación, sonido y museo
 - `web/pintura.js`: los efectos de las pinturas (WebGL)
 - `web/pulso.json`: intensidad de cada canción, diez veces por segundo; hay que añadir una entrada al sumar un audio
