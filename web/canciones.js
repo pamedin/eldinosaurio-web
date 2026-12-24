@@ -34,13 +34,13 @@ const CINTAS = [
 ];
 // El camino del disco: [fecha, título, texto]
 const CAMINO = [
-  ['Finales de 2021','Nace eldinosaurio','Pablo Medina, de Reus, y José de Hevia, de Palma, deciden hacer algo de una vez, aunque sea la última.'],
+  ['21 de diciembre de 2021','Un reto por WhatsApp','«Winterlong» se convierte en «Invierlargo», y dos amigos, en eldinosaurio.'],
   ['Septiembre de 2022','La primera grabación','«El Dinosaurio» se graba entre Diorama Sound, en Palma, y Peuy Road, en Les Borges del Camp.'],
   ['Febrero de 2023','«El Dinosaurio»','Sale el primer sencillo.'],
   ['Junio de 2023','«Golondrinas»','El segundo, con guitarras y mellotron.'],
   ['Agosto de 2023','«No queda nada»','Rodrigo Betrián la compuso en 2005. Lideraba Lunapark, la banda barcelonesa en la que también tocó Pablo.'],
   ['Septiembre de 2023','«Lo mejor»','El último adelanto antes del disco.'],
-  ['2 de febrero de 2024','«Invierlargo»','Doce canciones, en CD y en digital. El disco se presenta en Espai Xocolat, en Palma.']
+  ['2 de febrero de 2024','«Invierlargo»','Doce canciones, en CD y en digital. Se presenta en Espai Xocolat, en Palma, sin tocar una sola nota.']
 ];
 // Recortes: [medio, fecha, titular, enlace, clase]
 const PRENSA = [
