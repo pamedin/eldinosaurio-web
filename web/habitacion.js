@@ -160,6 +160,8 @@ function muestraCancion(id,clave){
   $('c-video').hidden=!c.video;if(c.video)$('c-video').href='https://www.youtube.com/watch?v='+c.video;
   $('c-video').classList.toggle('rojo',!!c.sinAudio);
   $('c-disco').hidden=!c.sinAudio;$('c-disco').classList.toggle('rojo',!!c.sinAudio&&!c.video);
+  const i=CANCIONES.indexOf(c);$('c-disco-nav').hidden=!S.disco;
+  for(const [b,n,f] of [['c-ant',CANCIONES[i-1],'Anterior: '],['c-sig',CANCIONES[i+1],'Siguiente: ']]){$(b).hidden=!n;if(n){$(b).textContent=f+n.titulo;$(b).onclick=()=>ve('cancion',n.id);}}
   ponLetra(id);const hay=!!LETRAS[id];$('c-letra').hidden=!hay;verLetra(hay&&S.letra!==false);
   $('c-barra').value=0;$('c-barra').style.setProperty('--v','0%');$('c-tiempo').textContent='0:00';
   if(c.sinAudio)calla();else suena(id);

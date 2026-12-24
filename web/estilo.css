@@ -62,6 +62,7 @@ button,input{font:inherit;color:inherit}
 #c-autor{margin-top:6px;color:#ded4bd}#c-autor:empty{display:none}
 #c-mandos{display:flex;align-items:center;gap:14px;margin:18px 0 12px;max-width:620px}
 #c-play{min-width:112px}#c-tiempo{font-variant-numeric:tabular-nums;min-width:3em}
+#c-disco-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 #c-extra{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px}
 input[type=range]{flex:1;appearance:none;height:44px;background:none;cursor:pointer;margin:0}
 input[type=range]::-webkit-slider-runnable-track{height:5px;background:linear-gradient(90deg,var(--claro) var(--v,0%),#f3ead655 var(--v,0%));border-radius:4px}
@@ -153,6 +154,7 @@ form input::placeholder{color:#6b5a36}
   #letra{order:-1;flex:1 1 0;min-height:0;margin-top:60px;padding:16vh 0 22vh}
   .verso{font-size:27px}
   #cancion:not(.sin-letra){background:linear-gradient(0deg,#050806eb 0,#050806a6 45%,#05080666)}
+  #c-disco-nav{flex-wrap:nowrap;gap:8px;margin-top:4px}#c-disco-nav .boton{flex:1;padding:6px 8px;font-size:15px;line-height:1.15}#c-extra{margin-top:8px}
   #c-titulo{margin-bottom:4px}#c-mandos{margin:8px 0 6px}
   .cosa b{font-size:26px}
   #barra button{padding:4px 10px}
