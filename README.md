@@ -9,6 +9,8 @@ Sitio estático, sin compilación. Todo lo que se publica está en `web/`.
 - `web/pulso.json`: intensidad de cada canción, diez veces por segundo; hay que añadir una entrada al sumar un audio
 - `web/audio/`, `web/img/`: mp3 a 112 kbps e imágenes
 
+- `functions/audio/`: entrega los mp3 por trozos, necesario para iPhone
+
 En Cloudflare Pages: rama `main`, sin comando de compilación, directorio de salida `web`.
 
 Música e imágenes © eldinosaurio. Todos los derechos reservados.
