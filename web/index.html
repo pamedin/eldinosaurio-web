@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Eldinosaurio</title>
+<meta name="description" content="Eldinosaurio, pop de guitarras. Entra a oscuras en la habitación, busca con la linterna y despierta las canciones de Invierlargo.">
+<meta property="og:title" content="Eldinosaurio">
+<meta property="og:description" content="Me desperté, y el monstruo aún estaba ahí.">
+<meta name="theme-color" content="#0a100c">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Londrina+Solid:wght@300;400;900&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="dormido">
+<canvas id="lienzo" aria-hidden="true"></canvas>
+<div id="velo" aria-hidden="true"></div>
+
+<main id="cuarto" aria-label="La habitación">
+  <div id="cosas"></div>
+  <p id="pista">Mueve la linterna. Arrastra para girarte. Pulsa los ojos.</p>
+</main>
+
+<section id="entrada" aria-label="Entrada">
+  <div class="parpado arriba"></div><div class="parpado abajo"></div>
+  <div class="dentro">
+    <img src="img/logotipo.png" alt="eldinosaurio" width="900" height="876">
+    <h1>Me desperté</h1>
+    <button id="abrir" class="boton" disabled>Buscando la linterna…</button>
+    <p>Mejor con sonido y a oscuras</p>
+  </div>
+</section>
+<p id="monstruo" aria-hidden="true">y el monstruo aún estaba ahí</p>
+
+<section id="cancion" hidden aria-labelledby="c-titulo">
+  <button class="volver boton" data-ir="cuarto">Volver a la habitación</button>
+  <div class="pie">
+    <p id="c-objeto"></p>
+    <h2 id="c-titulo" tabindex="-1"></h2>
+    <p id="c-verso"></p>
+    <p id="c-autor"></p>
+    <div id="c-mandos">
+      <button id="c-play" class="boton rojo">Pausa</button>
+      <input id="c-barra" type="range" min="0" max="1000" value="0" aria-label="Posición en la canción">
+      <span id="c-tiempo">0:00</span>
+    </div>
+    <div id="c-extra">
+      <button id="c-letra" class="boton" aria-expanded="false" aria-controls="letra">Letra</button>
+      <button id="c-otra" class="boton"></button>
+      <a id="c-video" class="boton" target="_blank" rel="noopener">Ver el videoclip</a>
+      <a id="c-disco" class="boton" target="_blank" rel="noopener" href="https://orcd.co/invierlargo">Escuchar en plataformas</a>
+    </div>
+  </div>
+  <div id="letra" hidden tabindex="0" aria-label="Letra"></div>
+</section>
+
+<section id="gira" hidden aria-labelledby="g-titulo">
+  <button class="volver boton" data-ir="cuarto">Volver a la habitación</button>
+  <header>
+    <img src="img/fosil.jpg" alt="Pintura de un esqueleto fósil sobre tierra ocre" width="1024" height="1007">
+    <div>
+      <h2 id="g-titulo" tabindex="-1">La gira que nunca ocurrió</h2>
+      <p>Eldinosaurio no ha dado un solo concierto. Aquí se conserva todo lo que quedó de ellos.</p>
+    </div>
+  </header>
+
+  <div class="sala papel">
+    <figure>
+      <div id="cartel">
+        <h3>Gira Nunca Ocurrirán</h3>
+        <ol id="fechas"></ol>
+        <img src="img/logotipo.png" alt="eldinosaurio" loading="lazy" width="900" height="876">
+      </div>
+      <figcaption><b>Cartel.</b> Nadie llegó a pegarlo. Ni las fechas ni las salas existen.</figcaption>
+    </figure>
+    <figure>
+      <div id="entrada-papel">
+        <div class="cuerpo"><small>Admite a</small><strong id="e-nombre">quien no vino</strong><span>31 de abril, Sala Cretácico</span><span>Fila 0, butaca con cola</span></div>
+        <div class="matriz"><img src="img/logo.png" alt="" loading="lazy" width="600" height="450"><span id="e-num">N.º 00000</span></div>
+      </div>
+      <form id="e-form">
+        <label for="e-campo">¿A nombre de quién?</label>
+        <div><input id="e-campo" maxlength="26" autocomplete="off" placeholder="Tu nombre"><button class="boton negro">Emitir entrada</button></div>
+      </form>
+      <figcaption><b>Entrada.</b> No sirve para entrar a ningún concierto. Puedes decir que estuviste.</figcaption>
+    </figure>
+  </div>
+
+  <div class="sala mesa">
+    <div>
+      <h3>La mesa sigue encendida</h3>
+      <p>Este documento sí es auténtico: es el rider técnico del grupo. Dieciséis canales, cinco monitores y una tarima de 2 × 2 metros para la batería. Lleva escrito desde 2022, esperando un escenario.</p>
+      <p id="senal">Sin señal</p>
+    </div>
+    <div id="canales"></div>
+  </div>
+
+  <div class="sala cintas">
+    <h3>Grabaciones que sobrevivieron</h3>
+    <p>Maquetas, inéditas y versiones acústicas que no están en el disco.</p>
+    <div id="cintas"></div>
+  </div>
+
+  <div class="sala duo">
+    <img src="img/duo.jpg" alt="Dos figuras idénticas de tupé y chaqueta bordada, sentadas en sillas frente a un mar gris" loading="lazy" width="1080" height="1070">
+    <div>
+      <h3>El dúo, esperando la prueba de sonido</h3>
+      <p>Eldinosaurio son Pablo Medina (Reus) y José de Hevia (Palma). Se formaron a finales de 2021 con la intención de hacer algo de una vez, aunque fuera la última.</p>
+      <p><i>Invierlargo</i> se grabó en 2023 en Diorama Sound (Palma) y Peuy Road (Les Borges del Camp), con Bruno de la Rosa al bajo y Pedro Moyà a la batería. Lo mezcló y masterizó Toni Salvá. Lo edita Produccions Blau.</p>
+      <nav aria-label="Enlaces del grupo">
+        <a class="boton negro" target="_blank" rel="noopener" href="https://produccionsblau.com/es/disco/920/invierlargo">Comprar el CD</a>
+        <a class="boton negro" target="_blank" rel="noopener" href="https://orcd.co/invierlargo">Escuchar el disco</a>
+        <a class="boton negro" target="_blank" rel="noopener" href="https://youtube.com/@eldinosauriomusic">YouTube</a>
+        <a class="boton negro" target="_blank" rel="noopener" href="https://www.instagram.com/eldinosauriomusic/">Instagram</a>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<nav id="barra" aria-label="Mandos">
+  <button id="b-luz" aria-pressed="false">Encender la luz</button>
+  <button id="b-lista" aria-haspopup="dialog">Todo lo que hay</button>
+  <button id="b-suena" hidden></button>
+</nav>
+
+<dialog id="lista" aria-labelledby="l-titulo">
+  <h2 id="l-titulo">Todo lo que hay en la habitación</h2>
+  <ul id="l-ul"></ul>
+  <button id="l-cerrar" class="boton">Cerrar</button>
+</dialog>
+<dialog id="video" aria-label="Videoclip">
+  <div id="v-marco"></div>
+  <button id="v-cerrar" class="boton">Cerrar</button>
+</dialog>
+<div id="aviso" role="status"></div>
+<audio id="audio" preload="none"></audio>
+
+<script src="canciones.js"></script>
+<script src="letras.js"></script>
+<script src="pintura.js"></script>
+<script src="habitacion.js"></script>
+</body>
+</html>
