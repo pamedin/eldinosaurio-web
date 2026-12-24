@@ -90,7 +90,7 @@ function golpe(){
 const reloj=s=>{s=Math.max(0,s|0);return (s/60|0)+':'+String(s%60).padStart(2,'0');};
 const pista=()=>S.sonando&&busca(S.sonando.replace(/-ac$/,''));
 function suena(clave){
-  if(S.sonando!==clave){S.sonando=clave;audio.src='audio/'+clave+'.mp3';}
+  if(S.sonando!==clave){S.sonando=clave;audio.src='audio/'+clave+'.mp3?v=2';}
   audio.play().catch(e=>{if(e.name!=='AbortError'&&S.donde==='cancion')$('c-play').textContent='Escuchar';});
 }
 function calla(){audio.pause();}
