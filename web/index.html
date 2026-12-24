@@ -19,7 +19,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Londrina+Solid:wght@300;400;900&display=swap">
-<link rel="stylesheet" href="estilo.css?v=5">
+<link rel="stylesheet" href="estilo.css?v=7">
 </head>
 <body class="dormido">
 <canvas id="lienzo" aria-hidden="true"></canvas>
@@ -102,6 +102,7 @@
     <div>
       <h3>La mesa sigue encendida</h3>
       <p>Este documento sí es auténtico: es el rider técnico del grupo. Dieciséis canales, cinco monitores y una tarima de 2 × 2 metros para la batería. Lleva escrito desde 2022, esperando un escenario.</p>
+      <p>En febrero de 2024, <a href="https://ib3.org/el-duet-el-dinosaurio-publica-invierlargo" target="_blank" rel="noopener">IB3 Notícies</a> contó que el concierto de presentación todavía no tenía fecha. Sigue sin tenerla.</p>
       <p id="senal">Sin señal</p>
     </div>
     <div id="canales"></div>
@@ -118,13 +119,47 @@
     <div>
       <h3>El dúo, esperando la prueba de sonido</h3>
       <p>Eldinosaurio son Pablo Medina (Reus) y José de Hevia (Palma). Se formaron a finales de 2021 con la intención de hacer algo de una vez, aunque fuera la última.</p>
-      <p><i>Invierlargo</i> se grabó en 2023 en Diorama Sound (Palma) y Peuy Road (Les Borges del Camp), con Bruno de la Rosa al bajo y Pedro Moyà a la batería. Lo mezcló y masterizó Toni Salvá. Lo edita Produccions Blau.</p>
+      <p>No han tocado en directo, pero sí tienen un disco. Su historia está en el cuadro del coche.</p>
       <nav aria-label="Enlaces del grupo">
         <a class="boton negro" target="_blank" rel="noopener" href="https://produccionsblau.com/es/disco/920/invierlargo">Comprar el CD</a>
         <a class="boton negro" target="_blank" rel="noopener" href="https://orcd.co/invierlargo">Escuchar el disco</a>
         <a class="boton negro" target="_blank" rel="noopener" href="https://youtube.com/@eldinosauriomusic">YouTube</a>
         <a class="boton negro" target="_blank" rel="noopener" href="https://www.instagram.com/eldinosauriomusic/">Instagram</a>
       </nav>
+    </div>
+  </div>
+</section>
+
+<section id="disco" hidden aria-labelledby="d-titulo">
+  <button class="volver boton" data-ir="cuarto">Volver a la habitación</button>
+  <header>
+    <div>
+      <h2 id="d-titulo" tabindex="-1">Invierlargo</h2>
+      <p>El primer disco de eldinosaurio. El título es un guiño a Neil Young, y la carretera, larga.</p>
+      <div class="botones">
+        <button id="d-todo" class="boton rojo">Poner el disco entero</button>
+        <a class="boton" target="_blank" rel="noopener" href="https://produccionsblau.com/es/disco/920/invierlargo">CD en Blau</a>
+        <a class="boton" target="_blank" rel="noopener" href="https://www.fnac.es/ia1103649/El-Dinosaurio">CD en Fnac</a>
+        <a class="boton" target="_blank" rel="noopener" href="https://orcd.co/invierlargo">Otras plataformas</a>
+      </div>
+    </div>
+  </header>
+  <div class="sala temas"><h3>Doce canciones</h3><ol id="d-temas"></ol></div>
+  <figure class="foto"><img src="img/foto-mar.jpg" alt="Pablo Medina y José de Hevia con gafas de sol entre olivos, con el mar al fondo, en blanco y negro" loading="lazy" width="1500" height="981"><figcaption>Pablo Medina y José de Hevia, abril de 2023, el año en que se grabó el disco.</figcaption></figure>
+  <div class="sala carretera"><h3>Más de dos años de camino</h3><ol id="d-camino"></ol></div>
+  <div class="sala prensa"><h3>Lo que se dijo</h3><div id="d-prensa"></div></div>
+  <div class="sala creditos">
+    <img src="img/foto-valla.jpg" alt="Los dos apoyados en una valla de madera, al sol, en blanco y negro" loading="lazy" width="1000" height="1334">
+    <div>
+      <h3>Quién iba en el coche</h3>
+      <dl>
+        <dt>José de Hevia</dt><dd>Voz y guitarras</dd>
+        <dt>Pablo Medina</dt><dd>Voz, guitarras y sintes</dd>
+        <dt>Bruno de la Rosa</dt><dd>Bajo</dd>
+        <dt>Pedro Moyà</dt><dd>Batería</dd>
+        <dt>Toni Salvá</dt><dd>Mezcla y masterización, en Diorama Sound</dd>
+      </dl>
+      <p>Letra y música de José de Hevia y Pablo Medina, excepto «No queda nada», de Rodrigo Betrián. Grabado durante 2023 en Diorama Sound (Palma de Mallorca) y Peuy Road (Les Borges del Camp). Editado por Produccions Blau y Discos del Cretácico.</p>
     </div>
   </div>
 </section>
@@ -147,9 +182,9 @@
 <div id="aviso" role="status"></div>
 <audio id="audio" preload="none"></audio>
 
-<script src="canciones.js?v=5"></script>
-<script src="letras.js?v=5"></script>
-<script src="pintura.js?v=5"></script>
-<script src="habitacion.js?v=5"></script>
+<script src="canciones.js?v=7"></script>
+<script src="letras.js?v=7"></script>
+<script src="pintura.js?v=7"></script>
+<script src="habitacion.js?v=7"></script>
 </body>
 </html>

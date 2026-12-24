@@ -144,7 +144,51 @@ form input::placeholder{color:#6b5a36}
 .duo{background:#d7dbd8;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center;padding-bottom:110px}
 .duo nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 
+/* el disco: noche de carretera, rosa del guardarraíl y luz de faros */
+#disco{position:fixed;inset:0;z-index:3;overflow-y:auto;background:#12242c;color:#f6ecd4}
+#disco .volver{position:sticky;top:16px;left:auto;display:flex;width:fit-content;height:44px;margin:0 0 -44px clamp(16px,4vw,56px);translate:0 16px}
+#disco header{min-height:min(100vh,760px);display:flex;align-items:flex-end;padding:90px max(16px,calc(50vw - 600px)) clamp(32px,5vw,60px);background:linear-gradient(0deg,#12242c 2%,#12242cb0 34%,#12242c00 70%),url(img/coche.jpg) 50% 46%/cover}
+#disco h2{font-size:clamp(64px,12vw,150px);line-height:.88;margin-bottom:14px;text-shadow:0 2px 18px #0008}
+#disco header p{font-size:21px;line-height:1.4;max-width:25em;text-shadow:0 1px 10px #000}
+.botones{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#d-temas{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#d-temas button{position:relative;display:flex;align-items:flex-end;width:100%;aspect-ratio:1.25;padding:12px;border:0;border-radius:3px 14px 4px 12px;background-size:cover;background-position:50% 40%;overflow:hidden;cursor:pointer;text-align:left}
+#d-temas button::before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#050a0df0 8%,#050a0d8c 45%,#050a0d26);transition:opacity .25s}
+#d-temas button:hover::before{opacity:.72}
+#d-temas span{position:relative;font:400 clamp(21px,2.1vw,28px)/1.02 var(--titulo)}
+.foto{position:relative;background:#0b1519}.foto img{width:100%;max-height:92vh;object-fit:cover;object-position:50% 25%}
+.foto figcaption{margin:0;max-width:none;padding:14px max(16px,calc(50vw - 600px));color:#d9d0ba}
+.carretera{background:#26292b}
+#d-camino{position:relative;list-style:none;margin:30px 0 0;padding:0 0 10px;background:linear-gradient(#f3e3b0,#f3e3b0) calc(50% - 74px) 0/3px 100% no-repeat,linear-gradient(#f3e3b0,#f3e3b0) calc(50% + 74px) 0/3px 100% no-repeat,repeating-linear-gradient(0deg,#f3e3b0 0 34px,#0000 34px 74px) 50% 0/6px 100% no-repeat}
+#d-camino li{position:relative;width:calc(50% - 104px);padding:8px 0 34px;text-align:right}
+#d-camino li:nth-child(even){margin-left:auto;text-align:left}
+#d-camino li:not(:first-child){margin-top:-34px}
+#d-camino time{display:block;color:#ff9db0}#d-camino b{display:block;font:400 clamp(27px,3vw,36px)/1.05 var(--titulo);margin:2px 0 5px}
+#d-camino li:last-child b{font-size:clamp(38px,5vw,58px);color:#ffd98a}
+.prensa{background:#d06a7d;color:#1d1408}
+#d-prensa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 22px;align-items:start;margin-top:30px}
+#d-prensa a{display:block;padding:20px 20px 24px;background:#efe9da;color:#1c1a16;text-decoration:none;box-shadow:0 12px 20px -8px #4a0f1c99;clip-path:polygon(0 1%,22% 0,48% 1.4%,77% 0,100% 1.2%,99.2% 34%,100% 70%,99% 100%,71% 98.8%,40% 100%,13% 98.9%,1% 100%,0 63%,1% 28%);transition:translate .2s}
+#d-prensa .tele,#d-prensa .ancha{grid-column:span 2}
+#d-prensa a:nth-child(2){rotate:-1.6deg}#d-prensa a:nth-child(3){rotate:1.4deg;margin-top:18px}#d-prensa a:nth-child(4){rotate:1.2deg}#d-prensa a:nth-child(5){rotate:-.9deg;margin-top:10px}#d-prensa a:nth-child(6){rotate:1.5deg}
+#d-prensa .ancha strong{font-size:36px}
+#d-prensa .tele{clip-path:none;border:14px solid #3a2617;border-right-width:64px;border-radius:20px;background:radial-gradient(circle at 50% 40%,#2c4a55,#0a1418 85%);color:#eef6f2;position:relative;min-height:250px;padding:24px}
+#d-prensa .tele::before{content:'';position:absolute;right:-48px;top:22px;width:32px;height:92px;background:radial-gradient(circle at 50% 16px,#d8c79a 0 15px,#0000 16px),radial-gradient(circle at 50% 66px,#d8c79a 0 15px,#0000 16px)}
+#d-prensa .tele small{border-color:#eef6f266}#d-prensa .tele strong{font-size:33px}
+#d-prensa .tele span{display:inline-block;text-decoration:none;background:#c4304a;padding:9px 18px;border-radius:3px 14px 4px 12px}
+.mesa a{color:#ffd257}
+#d-prensa a:hover{translate:0 -5px}
+#d-prensa small{display:block;font-size:15px;padding-bottom:8px;border-bottom:2px solid #1c1a16;margin-bottom:12px}
+#d-prensa strong{display:block;font:700 27px/1.12 Georgia,'Times New Roman',serif;margin-bottom:14px;text-wrap:balance}
+#d-prensa span{text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.creditos{display:grid;grid-template-columns:.8fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;padding-bottom:120px}
+.creditos dl{margin:0 0 22px}.creditos dt{font:400 28px/1.1 var(--titulo)}.creditos dd{margin:0 0 12px;color:#ff9db0}
+
+@media(min-width:761px) and (max-width:1000px){#d-prensa{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
+  .creditos,#d-prensa{grid-template-columns:minmax(0,1fr)}#d-prensa a:nth-child(n){margin-top:0;grid-column:auto}#d-prensa .tele{border-right-width:46px;padding:18px}#d-prensa .tele::before{right:-39px}#d-prensa .ancha strong{font-size:29px}
+  #d-temas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #d-camino{background:linear-gradient(#f3e3b0,#f3e3b0) 0 0/3px 100% no-repeat,linear-gradient(#f3e3b0,#f3e3b0) 58px 0/3px 100% no-repeat,repeating-linear-gradient(0deg,#f3e3b0 0 26px,#0000 26px 56px) 28px 0/5px 100% no-repeat}
+  #d-camino li:nth-child(n){width:auto;margin:0 0 0 80px;text-align:left;padding:4px 0 24px}
   #gira header,.papel,.mesa,.duo{grid-template-columns:minmax(0,1fr)}
   #gira header img{height:48vh}
   #cartel{aspect-ratio:auto;min-height:560px;background:linear-gradient(#0000 14%,#1b0703f2 46%),url(img/extincion.jpg) 50% 0/auto 62% no-repeat #1b0703}
